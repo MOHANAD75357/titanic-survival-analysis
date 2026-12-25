@@ -45,7 +45,7 @@ The first run needs an internet connection, because seaborn downloads the data.
 
 ## Background
 
-By Mohanad Qasem. It began as an assignment for a data mining course at Bishop's University. An AI assistant helped draft the code, figures and text of the original, and helped edit this version.
+By Mohanad Qasem. It began as an assignment for a data mining course at Bishop's University.
 
 The dataset comes from [seaborn](https://github.com/mwaskom/seaborn-data).
 
